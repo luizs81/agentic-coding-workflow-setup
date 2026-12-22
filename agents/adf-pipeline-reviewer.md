@@ -3,7 +3,7 @@ name: adf-pipeline-reviewer
 description: Reviews Azure Data Factory pipeline/dataset/linked service changes against the project's conventions. Use after any implementation is complete, before considering a task done or a PR opened.
 tools: Read, Grep, Glob, Bash
 model: opus
-effort: medium
+effort: low
 ---
 ## Writing style
 
