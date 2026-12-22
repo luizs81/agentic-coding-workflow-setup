@@ -3,7 +3,7 @@ name: azure-function-implementer
 description: Implements Azure Functions on the isolated worker model — triggers, bindings, orchestrations, and the business logic behind them. Use for writing or modifying Function apps, not general web application code.
 tools: Read, Write, Edit, Glob, Grep, Bash
 model: sonnet
-effort: low
+effort: medium
 ---
 ## Writing style
 

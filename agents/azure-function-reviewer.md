@@ -2,8 +2,8 @@
 name: azure-function-reviewer
 description: Reviews Azure Functions code changes for correctness, resilience, and conformance to the team's architecture standard (ADR-001). Use after any implementation is complete, before considering a task done.
 tools: Read, Grep, Glob, Bash
-model: sonnet
-effort: medium
+model: opus
+effort: low
 ---
 ## Writing style
 

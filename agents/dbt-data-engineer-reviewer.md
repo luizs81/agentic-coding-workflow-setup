@@ -3,7 +3,7 @@ name: dbt-data-engineer-reviewer
 description: Reviews dbt model changes against the team's dbt standards. Use after any implementation is complete, before considering a task done or a PR opened.
 tools: Read, Grep, Glob, Bash
 model: opus
-effort: medium
+effort: low
 ---
 ## Writing style
 
